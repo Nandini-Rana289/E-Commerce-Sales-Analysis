@@ -8,6 +8,22 @@ This project analyzes e-commerce business data using MySQL to identify sales tre
 
 The goal is to transform raw data into meaningful insights that can support better business decisions.
 
+E-Commerce-Sales-Analysis/
+│
+├── Dataset/
+│   ├── ecommerce-sales-insights-v5-csv-categories.csv
+│   ├── ecommerce-sales-insights-v5-csv-customers.csv
+│   ├── ecommerce-sales-insights-v5-csv-orders.csv
+│   ├── ecommerce-sales-insights-v5-csv-payments.csv
+│   └── ecommerce-sales-insights-v5-csv-products.csv
+│
+├── SQL_Queries/
+│
+├── Screenshots/
+│
+└── README.md
+
+
 Tools & Technologies
 
 - MySQL
