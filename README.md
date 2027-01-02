@@ -11,18 +11,18 @@ The goal is to transform raw data into meaningful insights that can support bett
 E-Commerce-Sales-Analysis/
 │
 ├── Dataset/
-│   ├── ecommerce-sales-insights-v5-csv-categories.csv
-│   ├── ecommerce-sales-insights-v5-csv-customers.csv
-│   ├── ecommerce-sales-insights-v5-csv-orders.csv
-│   ├── ecommerce-sales-insights-v5-csv-payments.csv
-│   └── ecommerce-sales-insights-v5-csv-products.csv
+│   ├── categories.csv
+│   ├── customers.csv
+│   ├── orders.csv
+│   ├── payments.csv
+│   └── products.csv
 │
 ├── SQL_Queries/
+│   └── ecommerce_analysis.sql
 │
 ├── Screenshots/
 │
 └── README.md
-
 
 Tools & Technologies
 
