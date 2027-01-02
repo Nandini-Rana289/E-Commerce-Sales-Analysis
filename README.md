@@ -7,7 +7,7 @@ Project Overview
 This project analyzes e-commerce business data using MySQL to identify sales trends, customer purchasing behaviour, payment patterns, and business performance.
 
 The goal is to transform raw data into meaningful insights that can support better business decisions.
-
+```
 E-Commerce-Sales-Analysis/
 │
 ├── Dataset/
@@ -23,6 +23,7 @@ E-Commerce-Sales-Analysis/
 ├── Screenshots/
 │
 └── README.md
+```
 
 Tools & Technologies
 
